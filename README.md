@@ -74,8 +74,6 @@ Repositórios privados não são listados aqui. Esta seção será atualizada co
 
 ## 🎮 Meu GitHub
 
-Transformei meu histórico de contribuições em um pequeno arcade. O Pac-Man percorre o calendário de atividades e é atualizado automaticamente pelo GitHub Actions.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brenaperes12/brenaperes12/output/pacman-contribution-graph-dark.svg">
@@ -85,8 +83,6 @@ Transformei meu histórico de contribuições em um pequeno arcade. O Pac-Man pe
 </p>
 
 <div align="center">
-
-*O jogo aparece depois que a automação for executada com sucesso.*
 
 [Ver meu histórico de contribuições](https://github.com/brenaperes12)
 
